@@ -30,3 +30,10 @@ The hosted service does not expose its deployed commit. The source reference rec
 ## GitHub activity
 
 The live contribution chart is provided by the open-source [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) service, using its `github` and `github_dark` themes. These are live external images; availability and data freshness depend on that service and GitHub's image cache. The header's water animation is decorative and does not represent contribution data.
+
+### Profile charts
+
+- [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) supplies the streak. The language cards use GitHub Profile Summary Cards. These providers use separate datasets and cache schedules.
+- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) and [GitHub Trophies](https://github.com/lucthienphong1120/github-trophies) calculate the rank and trophies independently.
+- The daily workflow runs [generate_extras.py](scripts/generate_extras.py) after the fixed calendar. The skyline and snake use the same 365 public day counts. Both are original SVG renderings. Reduced motion selects a static snake.
+- Commit rhythm groups the latest 100 public GitHub commit search results by author timestamp in UTC+8. Only aggregates are stored. If search is unavailable the last successful chart stays in place.

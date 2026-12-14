@@ -91,6 +91,15 @@ AIによる食材の識別とレシピの提案を組み合わせ、機能だけ
 
 <sub>総合ランクは<a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a>、部門別のトロフィーは<a href="https://github.com/lucthienphong1120/github-trophies">GitHub Trophies</a>の独自基準で算出しています。</sub>
 
+### Contribution streak
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pepper161&amp;theme=github-dark-blue">
+  <img src="https://streak-stats.demolab.com/?user=Pepper161&amp;theme=default" width="550" alt="Contribution streak — 累計、現在の連続活動日数、最長記録">
+</picture>
+
+<sub>[GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) · 左から累計、現在の連続活動日数、最長記録。</sub>
+
 ### Contributions
 
 <!-- fixed-scale-activity:start -->
@@ -111,11 +120,45 @@ AIによる食材の識別とレシピの提案を組み合わせ、機能だけ
 
 <sub>Live cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a></sub>
 
+<details>
+<summary><strong>開発のリズムを見る · Commit rhythm &amp; languages</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/habits-dark.svg">
+  <img src="assets/habits-light.svg" width="340" alt="Commit rhythm — 時間帯別の棒グラフと曜日別のコミット数">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pepper161&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pepper161&amp;theme=github" width="340" alt="Languages by commit — コミット数で見た上位言語">
+</picture>
+
+<sub>時間帯・曜日はGitHubの検索で取得した直近100件の公開コミット。作成時刻をマレーシア時間（UTC+8）で集計しています。言語別の集計はGitHub Profile Summary Cardsによるものです。</sub>
+
+</details>
+
+### Contribution skyline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" width="100%" alt="Contribution skyline — 過去365日間の活動を1日1本のタワーで表示">
+</picture>
+
+<sub>奥から手前に日曜〜土曜、左から右に週が進みます。高さと色は上のカレンダーと同じ5段階です。</sub>
+
 ## Current focus
 
 - **Development & handover** — Kopi Chatの改善と、後輩が開発を進めるための資料・手順の整備。
 - **Final-year research** — AI生成コードの修正に渡す情報と、コードの正しさ・処理負担の関係を調べる研究。
 - **Career interests** — 技術と開発経験を生かし、課題の特定から実行・定着まで関わるコンサルティング。
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="Contribution snake — 過去365日の活動マスをたどるヘビ">
+</picture>
 
 <sub>University of Nottingham Malaysia · BSc (Hons) Computer Science · Expected July 2027</sub><br>
 <sub>Made with <a href="https://github.com/patch-gg/pixelfx">pixelfx</a>, <a href="https://github.com/showheyohtaki/motion-prompt">Motion Prompt</a> and <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> · <a href="ASSETS.md">Credits and licenses</a></sub>

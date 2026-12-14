@@ -22,17 +22,20 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check parser and fixed thresholds
-        run: python -m unittest discover -s scripts -p 'test_generate_activity.py'
+        run: python -m unittest discover -s scripts -p 'test_generate*.py'
       - name: Generate public profile activity
         run: python scripts/generate_activity.py
+      - name: Build skyline, snake and public commit charts
+        run: python scripts/generate_extras.py
       - name: Publish updated SVGs
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/activity-fixed-light.svg assets/activity-fixed-dark.svg
+          git add assets/skyline-*.svg assets/snake-*.svg assets/habits-*.svg
           if git diff --cached --quiet; then
             echo 'Activity images are already current.'
             exit 0
           fi
-          git commit -m 'chore: refresh fixed-scale activity'
+          git commit -m 'chore: refresh profile activity charts'
           git push
