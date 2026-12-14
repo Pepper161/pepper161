@@ -23,6 +23,9 @@ class Charts(unittest.TestCase):
     @patch("generate_extras.commit_times", side_effect=TimeoutError)
     @patch("generate_extras.save")
     def test_search_failure_preserves_habits(self, save, search):
-        main()
+        with patch("builtins.print") as log:
+            main()
+        log.assert_called_once()
+        self.assertIn("Keeping previous commit charts", log.call_args.args[0])
         self.assertEqual(save.call_count, 6)
         self.assertFalse(any(call.args[0] == "habits" for call in save.call_args_list))
