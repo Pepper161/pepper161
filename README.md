@@ -78,6 +78,19 @@ AIによる食材の識別とレシピの提案を組み合わせ、機能だけ
 
 <sub>言語の割合は、各リポジトリの主な言語をリポジトリ数で集計しています。</sub>
 
+### Rank &amp; Trophies
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Pepper161&amp;hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&amp;theme=github_dark">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pepper161&amp;hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&amp;theme=default" width="340" alt="Overall Rank — GitHub Readme Statsによる総合ランク">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=Pepper161&amp;column=3&amp;title=Commits%2CPullRequest%2CIssues%2CRepositories%2CFollowers%2CStars&amp;margin-w=6&amp;margin-h=6&amp;theme=darkhub">
+  <img src="https://github-trophies.vercel.app/?username=Pepper161&amp;column=3&amp;title=Commits%2CPullRequest%2CIssues%2CRepositories%2CFollowers%2CStars&amp;margin-w=6&amp;margin-h=6&amp;theme=flat" width="340" alt="Trophies — コミット、プルリクエスト、Issue、リポジトリ、フォロワー、スター">
+</picture>
+
+<sub>総合ランクは<a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a>、部門別のトロフィーは<a href="https://github.com/lucthienphong1120/github-trophies">GitHub Trophies</a>の独自基準で算出しています。</sub>
+
 ### Contributions
 
 <!-- fixed-scale-activity:start -->
