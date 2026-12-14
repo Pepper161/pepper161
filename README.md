@@ -65,6 +65,21 @@ AIによる食材の識別とレシピの提案を組み合わせ、機能だけ
 
 ## GitHub activity
 
+### Stats &amp; Most Used Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pepper161&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pepper161&amp;theme=github" width="340" alt="GitHub Stats — スター、コミット、プルリクエスト、Issue、貢献先の数">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pepper161&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pepper161&amp;theme=github" width="340" alt="Most Used Languages — リポジトリ数に基づく上位5言語">
+</picture>
+
+<sub>言語の割合は、各リポジトリの主な言語をリポジトリ数で集計しています。</sub>
+
+### Contributions
+
 <!-- fixed-scale-activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-fixed-dark.svg">
@@ -81,7 +96,7 @@ AIによる食材の識別とレシピの提案を組み合わせ、機能だけ
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pepper161&amp;theme=github" width="100%" alt="Pepper161の過去1年間のGitHub活動。コントリビューションの推移とコミット・プルリクエスト等の内訳。">
 </picture>
 
-<sub>Live card by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a></sub>
+<sub>Live cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a></sub>
 
 ## Current focus
 
