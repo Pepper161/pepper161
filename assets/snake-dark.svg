@@ -102,7 +102,6 @@
 <rect x="79" y="37" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="64" y="37" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.274160;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="49" y="37" width="12" height="12" rx="3" fill="#2da664"><animate attributeName="fill" values="#2da664;#212b3b;#2da664" keyTimes="0;0.276744;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
-<rect x="34" y="37" width="12" height="12" rx="3" fill="#287c4c"><animate attributeName="fill" values="#287c4c;#212b3b;#287c4c" keyTimes="0;0.279328;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="34" y="52" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="49" y="52" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="64" y="52" width="12" height="12" rx="3" fill="#212b3b"></rect>
@@ -155,6 +154,7 @@
 <rect x="769" y="52" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.408527;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="784" y="52" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.411111;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="799" y="52" width="12" height="12" rx="3" fill="#39cf78"><animate attributeName="fill" values="#39cf78;#212b3b;#39cf78" keyTimes="0;0.413695;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="814" y="52" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="799" y="67" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.421447;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="784" y="67" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.424031;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="769" y="67" width="12" height="12" rx="3" fill="#39cf78"><animate attributeName="fill" values="#39cf78;#212b3b;#39cf78" keyTimes="0;0.426615;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
