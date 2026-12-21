@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="146" viewBox="0 0 860 146"><title>Contribution snake</title><rect x=".5" y=".5" width="859" height="145" rx="10" fill="#0d1117" stroke="#30363d"/><g fill="#f0f6fc" font-family="Segoe UI,system-ui,sans-serif"><rect x="34" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
-<rect x="49" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="146" viewBox="0 0 860 146"><title>Contribution snake</title><rect x=".5" y=".5" width="859" height="145" rx="10" fill="#0d1117" stroke="#30363d"/><g fill="#f0f6fc" font-family="Segoe UI,system-ui,sans-serif"><rect x="49" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="64" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="79" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="94" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
@@ -51,6 +50,7 @@
 <rect x="784" y="22" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.137209;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="799" y="22" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.139793;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="814" y="22" width="12" height="12" rx="3" fill="#212b3b"></rect>
+<rect x="814" y="37" width="12" height="12" rx="3" fill="#212b3b"></rect>
 <rect x="799" y="37" width="12" height="12" rx="3" fill="#39cf78"><animate attributeName="fill" values="#39cf78;#212b3b;#39cf78" keyTimes="0;0.147545;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="784" y="37" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.150129;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
 <rect x="769" y="37" width="12" height="12" rx="3" fill="#83f5ad"><animate attributeName="fill" values="#83f5ad;#212b3b;#83f5ad" keyTimes="0;0.152713;1" calcMode="discrete" dur="28s" repeatCount="indefinite"/></rect>
