@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300"><title>One tower per day, fixed contribution levels</title><rect x=".5" y=".5" width="859" height="299" rx="10" fill="#0d1117" stroke="#30363d"/><g fill="#f0f6fc" font-family="Segoe UI,system-ui,sans-serif"><text x="26" y="33" font-size="19" font-weight="600">Contribution skyline</text>
-<text x="832" y="32" fill="#9198a1" font-size="13" text-anchor="end">2025-12-25 – 2026-12-24</text>
-<g transform="translate(55 183)" fill="#293849"><title>2025-12-25 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
+<text x="832" y="32" fill="#9198a1" font-size="13" text-anchor="end">2025-12-26 – 2026-12-25</text>
 <g transform="translate(45 192)" fill="#293849"><title>2025-12-26 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
 <g transform="translate(35 149)" fill="#55b4fc"><title>2025-12-27 · 6</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v55l-12-1zM3 9l9-8v55l-9 8z"/><path d="M-9 8l12 1v55l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v55l-9 8z" fill="#082543" opacity=".54"/></g>
 <g transform="translate(108 147)" fill="#293849"><title>2025-12-28 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
@@ -365,6 +364,7 @@
 <g transform="translate(751 206)" fill="#293849"><title>2026-12-22 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
 <g transform="translate(741 215)" fill="#293849"><title>2026-12-23 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
 <g transform="translate(731 224)" fill="#293849"><title>2026-12-24 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
+<g transform="translate(721 233)" fill="#293849"><title>2026-12-25 · 0</title><path d="M0 0l12 1-9 8-12-1z"/><path d="M-9 8l12 1v3l-12-1zM3 9l9-8v3l-9 8z"/><path d="M-9 8l12 1v3l-12-1z" fill="#07395c" opacity=".27"/><path d="M3 9l9-8v3l-9 8z" fill="#082543" opacity=".54"/></g>
 <circle cx="255" cy="275" r="6" fill="#293849"/><text x="268" y="280" font-size="13">0</text>
 <circle cx="333" cy="275" r="6" fill="#82decf"/><text x="346" y="280" font-size="13">1–2</text>
 <circle cx="411" cy="275" r="6" fill="#48cbbd"/><text x="424" y="280" font-size="13">3–5</text>
